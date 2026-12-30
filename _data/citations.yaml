@@ -1,6 +1,18 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY FROM SOURCES.YAML (AND ELSEWHERE)
 # See https://github.com/greenelab/lab-website-template/wiki/Citations
 
+- id: doi:10.1163/15685403-bja10566
+  title: The complete mitochondrial genome of Chaenostoma orientale (Brachyura, Macrophthalmidae)
+    and its phylogenetic position
+  authors:
+  - Ka Yan Ma
+  - Jiayou Shao
+  publisher: Crustaceana
+  date: '2026-10-27'
+  link: https://doi.org/hc2bsv
+  orcid: 0000-0001-5690-2319
+  page: shaojiayou
+  _cache: 2a1c7c9ab8df60096bc9dd8bed6ee8caa669ecf52e2420a9c77fe9eff0e64a0e
 - id: doi:10.1186/s12864-026-13172-1
   title: 'Neuropeptide diversity and evolutionary patterns in crustaceans: insights
     into adaptations, agonism, and functional importance in organs'
